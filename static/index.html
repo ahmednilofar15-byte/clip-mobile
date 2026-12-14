@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111318"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Clip Mobile">
+<link rel="manifest" href="/static/manifest.json"><link rel="apple-touch-icon" href="/static/icon.svg">
+<title>Clip Mobile</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main class="shell">
+<header><div class="brandmark">C</div><div><div class="eyebrow">AI VIDEO STUDIO</div><h1>Clip Mobile</h1></div><span class="pill">BETA</span></header>
+<section class="intro"><div class="spark">✦</div><h2>Turn long videos<br><em>into standout clips.</em></h2><p>Find moments, create vertical edits and burn in captions automatically.</p></section>
+<form id="form">
+<label class="upload" for="video"><div class="uploadicon">＋</div><strong id="filetitle">Choose your video</strong><span id="filesub">MP4, MOV or other video from Photos</span><input id="video" name="video" type="file" accept="video/*" required></label>
+<div class="fields">
+<label>CLIP LENGTH<select name="clip_length"><option value="30">30 seconds</option><option value="45" selected>45 seconds</option><option value="60">60 seconds</option><option value="90">90 seconds</option></select></label>
+<label>NUMBER OF CLIPS<select name="clip_count"><option>3</option><option selected>5</option><option>10</option></select></label>
+</div>
+<label class="language">TRANSCRIPTION LANGUAGE<select name="language"><option value="auto">Auto-detect</option><option value="en">English</option><option value="hi">Hindi</option><option value="ur">Urdu</option><option value="de">German</option><option value="es">Spanish</option></select></label>
+<button id="go" type="submit"><span>✦</span> Create my clips <b>→</b></button>
+</form>
+<section id="status" class="status hidden"><div class="spinner"></div><div><strong id="statusTitle">Preparing your video…</strong><p id="statusText">Keep this page open while your clips are created.</p></div></section>
+<section id="result" class="result hidden"><div class="success">✓</div><h3>Your clips are ready</h3><p id="resultText"></p><a id="download" class="download" href="#">Download all clips <span>↓</span></a></section>
+<footer><span>CLIP MOBILE</span><span>Made for vertical video · 9:16</span></footer>
+<p class="privacy">Your video is uploaded to the server running this app for processing. Only upload videos you own or have permission to edit.</p>
+</main><script src="/static/app.js"></script>
+</body></html>
